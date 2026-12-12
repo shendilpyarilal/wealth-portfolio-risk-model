@@ -1,0 +1,4 @@
+model,accuracy,auc
+Logistic regression,0.769,0.654
+Random forest,0.698,0.593
+Persistence baseline,0.745,0.627
